@@ -1,0 +1,3 @@
+REVIEW FIX resolved and re-gated (coordinator, 2026-11-05T04:31:57Z)
+review: R6/reviews/figshare_19131281.md
+verification: R6/reviews/verify/figshare_19131281.md (VERIFY: RESOLVED, every P0/P1 checked against the current tree); GATE_OK on 73d18a11e3

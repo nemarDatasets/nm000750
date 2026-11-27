@@ -1,0 +1,307 @@
+{
+ "nm": "nm000750",
+ "written_utc": "2026-11-08T16:53:27Z",
+ "matched_against": {
+  "repo": "nemarDatasets/nm000750",
+  "branch": "main",
+  "sha": "518ec80835334f4e0c5646e625b5190759c93646",
+  "commit_date": "2026-11-05T19:40:55+00:00",
+  "commit_subject": "Update NEMAR metadata (pipeline: validated) [skip ci]",
+  "cloned_utc": "2026-11-08T15:23:53Z",
+  "method": "fresh git clone --depth 1 --filter=blob:limit=2m of main (text files only), read-only"
+ },
+ "document": {
+  "k": 0,
+  "doi": "10.1371/journal.pone.0265898",
+  "title": "Observation and motor imagery balance tasks evaluation: An fNIRS feasibility study",
+  "source_kind": "deposit sourcedata/paper copy (PDF)",
+  "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0265898&type=printable",
+  "indexed_text": "text/nm000750__0.txt",
+  "kind": "paper",
+  "first_author": "Latifah Almulla",
+  "year": 2022,
+  "licence_of_this_copy": "CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.",
+  "plain_text": "text/nm000750.txt",
+  "meta": "text/nm000750.meta.json"
+ },
+ "association": {
+  "verdict": "confirmed",
+  "evidence": [
+   {
+    "what": "data statement",
+    "paper": "raw data on Figshare doi 10.6084/m9.figshare.19131281",
+    "deposit": "ReferencesAndLinks https://doi.org/10.6084/m9.figshare.19131281.v1",
+    "quote": "The raw data can be foundon Figshare.The DOI is: 10.6084/m9. figshare.19131281",
+    "location": "page 1",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0265898&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0265898; page 1, paragraph 4 of text/nm000750__0.txt]"
+   },
+   {
+    "what": "N",
+    "paper": "17 recorded, 4 excluded for poor data quality, 13 analysed",
+    "deposit": "13 sub-* folders, 39 recordings (3 experiments x 13)",
+    "quote": "Therefore, their data were excluded from the analysis, leaving the data of thirteen subjects for the analysis.",
+    "location": "page 3",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0265898&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0265898; page 3, paragraph 15 of text/nm000750__0.txt]"
+   },
+   {
+    "what": "task",
+    "paper": "AO, AO+MI and MI experiments of static/dynamic standing balance tasks",
+    "deposit": "TaskName Group1/Group2/Group3 (13 each); release record: Group 1 AO, Group 2 AO+MI, Group 3 MI",
+    "quote": "throughout three different experimental setups of action observation (AO), a combination of action observation and motor imagery (AO+MI), and motor imagery (MI)",
+    "location": "page 1",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0265898&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0265898; page 1, paragraph 1 of text/nm000750__0.txt]"
+   },
+   {
+    "what": "device",
+    "paper": "tandem NIRSport 2 (NIRx), 760/850 nm; 16 sources, 15 detectors, 40 channels",
+    "deposit": "NIRSport 8x8 Tandem (NIRx), 3.47222 Hz, 760/850; 16 sources, 16 detectors, 40 pairs",
+    "quote": "Hence, sixteen sources and fifteen detectors were placed in the prefrontal cortex as well as in the right and left hemispheres of the motor cortex.",
+    "location": "page 3",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0265898&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0265898; page 3, paragraph 15 of text/nm000750__0.txt]"
+   },
+   {
+    "what": "authors",
+    "paper": "Almulla L, Al-Naib I, Ateeq IS, Althobaiti M (PLOS ONE)",
+    "deposit": "Authors: Almulla, Latifah; Ateeq, Ijlal Shahrukh; Al-Naib, Ibraheem; Althobaiti, Murad"
+   },
+   {
+    "what": "dates",
+    "paper": "PLOS ONE 2022",
+    "deposit": "Figshare 19131281 v1 (2022)"
+   }
+  ],
+  "note": "paper says 15 detectors, the files hold 16 detector optodes (40 pairs in both)"
+ },
+ "fields": [
+  {
+   "fact": "device.make",
+   "deposit": {
+    "value": "NIRx Medizintechnik GmbH",
+    "file": "sub-01/nirs/sub-01_task-Group1_nirs.json (Manufacturer; 1 distinct value(s) over 39 sidecars)"
+   },
+   "paper": {
+    "value": "NIRx",
+    "quote": "we used a continuous wave fNIRS system (tandem NIRSPORT 2 fNIRS system, from NIRx Medical Technologies, LLC) that operate on two wavelengths, 760, and 850 nm",
+    "location": "page 3",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0265898&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0265898; page 3, paragraph 14 of text/nm000750__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "device.model",
+   "deposit": {
+    "value": "NIRSport 8x8 Tandem",
+    "file": "sub-01/nirs/sub-01_task-Group1_nirs.json (ManufacturersModelName; 1 distinct value(s) over 39 sidecars)"
+   },
+   "paper": {
+    "value": "NIRSport 2 (tandem)",
+    "quote": "we used a continuous wave fNIRS system (tandem NIRSPORT 2 fNIRS system, from NIRx Medical Technologies, LLC)",
+    "location": "page 3",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0265898&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0265898; page 3, paragraph 14 of text/nm000750__0.txt]"
+   },
+   "verdict": "disagree",
+   "note": "file header names NIRSport 8x8 Tandem"
+  },
+  {
+   "fact": "device.wavelengths_nm",
+   "deposit": {
+    "value": [
+     760,
+     850
+    ],
+    "file": "sub-01/nirs/sub-01_task-Group1_channels.tsv (wavelength_nominal column)"
+   },
+   "paper": {
+    "value": [
+     760,
+     850
+    ],
+    "quote": "that operate on two wavelengths, 760, and 850 nm",
+    "location": "page 3",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0265898&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0265898; page 3, paragraph 14 of text/nm000750__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.n_sources",
+   "deposit": {
+    "value": 16,
+    "file": "sub-01/nirs/sub-01_task-Group1_nirs.json (NIRSSourceOptodeCount; 1 distinct value(s) over 39 sidecars)"
+   },
+   "paper": {
+    "value": 16,
+    "quote": "Hence, sixteen sources and fifteen detectors were placed in the prefrontal cortex as well as in the right and left hemispheres of the motor cortex.",
+    "location": "page 3",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0265898&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0265898; page 3, paragraph 15 of text/nm000750__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.n_detectors",
+   "deposit": {
+    "value": 16,
+    "file": "sub-01/nirs/sub-01_task-Group1_nirs.json (NIRSDetectorOptodeCount; 1 distinct value(s) over 39 sidecars)"
+   },
+   "paper": {
+    "value": 15,
+    "quote": "Hence, sixteen sources and fifteen detectors were placed in the prefrontal cortex as well as in the right and left hemispheres of the motor cortex.",
+    "location": "page 3",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0265898&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0265898; page 3, paragraph 15 of text/nm000750__0.txt]"
+   },
+   "verdict": "disagree"
+  },
+  {
+   "fact": "placement.n_channels",
+   "deposit": {
+    "value": 40,
+    "file": "sub-01/nirs/sub-01_task-Group1_channels.tsv and the other *_channels.tsv (distinct source-detector pairs per file)"
+   },
+   "paper": {
+    "value": 40,
+    "quote": "As a result, the data from 40 different channels were recorded.",
+    "location": "page 3",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0265898&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0265898; page 3, paragraph 15 of text/nm000750__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.sd_distance_mm",
+   "deposit": null,
+   "paper": {
+    "value": 30,
+    "quote": "The source-detector distance in the experimental setup ranges between 2.9 cm to 3.1 cm with a nominal value of 3.0 cm in most cases.",
+    "location": "page 3",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0265898&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0265898; page 3, paragraph 15 of text/nm000750__0.txt]"
+   },
+   "verdict": "fill",
+   "note": "29-31 mm, nominal 30 mm"
+  },
+  {
+   "fact": "placement.system",
+   "deposit": {
+    "value": "Other (n/a)",
+    "file": "sub-01/nirs/sub-01_coordsystem.json (NIRSCoordinateSystem / Units)"
+   },
+   "paper": {
+    "value": "10-20",
+    "quote": "fOLD toolbox was used to find out the position of fNIRS optodes based on the 10–20 EEG coordinates system according to a set of brain regions of interest",
+    "location": "page 3",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0265898&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0265898; page 3, paragraph 15 of text/nm000750__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.regions",
+   "deposit": null,
+   "paper": {
+    "value": [
+     "prefrontal cortex",
+     "left motor cortex",
+     "right motor cortex"
+    ],
+    "quote": "sixteen sources and fifteen detectors were placed in the prefrontal cortex as well as in the right and left hemispheres of the motor cortex",
+    "location": "page 3",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0265898&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0265898; page 3, paragraph 15 of text/nm000750__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.n",
+   "deposit": {
+    "value": 13,
+    "file": "sub-* folders (13); participants.tsv rows 13"
+   },
+   "paper": {
+    "value": 17,
+    "quote": "Seventeen healthy subjects with no history of any neurological orthopedic or visual disorders were participated in this study || leaving the data of thirteen subjects for the analysis",
+    "location": "page 3",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0265898&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0265898; page 3, paragraph 15 of text/nm000750__0.txt]"
+   },
+   "verdict": "disagree",
+   "note": "17 recorded; 4 excluded for very low data quality (dense dark hair); 13 analysed, and the release holds these 13"
+  },
+  {
+   "fact": "participants.age_mean",
+   "deposit": null,
+   "paper": {
+    "value": 32,
+    "quote": "(mean age of 32±11, fifteen male subjects, and two female subjects)",
+    "location": "page 3",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0265898&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0265898; page 3, paragraph 15 of text/nm000750__0.txt]"
+   },
+   "verdict": "fill",
+   "note": "all 17 participants"
+  },
+  {
+   "fact": "participants.age_sd",
+   "deposit": null,
+   "paper": {
+    "value": 11,
+    "quote": "(mean age of 32±11, fifteen male subjects, and two female subjects)",
+    "location": "page 3",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0265898&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0265898; page 3, paragraph 15 of text/nm000750__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.age_unit",
+   "deposit": null,
+   "paper": {
+    "value": "years",
+    "quote": "Thirteen healthy adult subjects followed five trials of static and dynamic standing balance tasks",
+    "location": "page 1",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0265898&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0265898; page 1, paragraph 1 of text/nm000750__0.txt]"
+   },
+   "verdict": "fill",
+   "note": "unit not written next to the age; implied by adult subjects with mean 32"
+  },
+  {
+   "fact": "participants.population",
+   "deposit": null,
+   "paper": {
+    "value": "adults",
+    "quote": "Thirteen healthy adult subjects followed five trials of static and dynamic standing balance tasks",
+    "location": "page 1",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0265898&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0265898; page 1, paragraph 1 of text/nm000750__0.txt]"
+   },
+   "verdict": "fill"
+  }
+ ],
+ "ethics": {
+  "committee": {
+   "value": "Institutional Review Board for research ethics at Imam Abdulrahman Bin Faisal University",
+   "quote": "All the experiments were conducted in accordance with the Institutional Review Board for research ethics at Imam Abdulrahman Bin Faisal University.",
+   "location": "page 3",
+   "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0265898&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0265898; page 3, paragraph 15 of text/nm000750__0.txt]"
+  },
+  "protocol_number": null,
+  "consent": {
+   "value": "written informed consent",
+   "quote": "the participants were briefed on the experiments and asked to sign a written informed consent",
+   "location": "page 3",
+   "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0265898&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0265898; page 3, paragraph 15 of text/nm000750__0.txt]"
+  }
+ },
+ "name_check": {
+  "name": "fNIRS during observation and motor imagery of balance tasks (Almulla et al. 2022)",
+  "parsed": {
+   "surname": "Almulla",
+   "year": 2022
+  },
+  "document_first_author": "Latifah Almulla",
+  "document_year": 2022,
+  "mismatches": []
+ },
+ "_paperenrich": {
+  "written_by": "enrichment pipeline (paper/report match)",
+  "screen": "fnirs_bids.enrich.screen_generated (dataset forbidden tokens)",
+  "withheld_paths": [],
+  "copy_licence": "CC-BY",
+  "quotes": "as matched",
+  "NIRSPlacementScheme_rule": {
+   "class": "descriptive",
+   "why": "custom/relative placement: short description from the placement facts"
+  },
+  "cap_rule": "no holder fact"
+ }
+}

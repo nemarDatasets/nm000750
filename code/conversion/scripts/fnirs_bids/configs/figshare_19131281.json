@@ -1,0 +1,11 @@
+{
+ "task_regex": "(Group[123])_Subject\\d+\\.",
+ "subjects_expected": 13,
+ "subjects_evidence": "Data Orgnization.pdf: each of the three Group folders holds the data of the same 13 subjects; the paper analysed 13 of 17 recruited subjects.",
+ "known_gaps": [
+  "task labels follow the release folders (Data Orgnization.pdf): task-Group1 = action observation experiment, task-Group2 = action observation and motor imagery experiment, task-Group3 = motor imagery experiment; each was done by the same 13 subjects",
+  "the NIRStar .wl1/.wl2 files store saturated samples as NaN, and the converted SNIRF keeps them (sub-04 task-Group3 has 1288 NaN values; a few other recordings had isolated NaNs in unused channels); unflagged copies (.nosatflags_wl1/2, 14 recordings) are not converted"
+ ],
+ "events_note": "Codes 1 and 2 alternate (5 each per recording, about 20-23 s apart). The census reads the conditions from the paper as rest and task (paper-derived, not stated in the data files). Durations are n/a.",
+ "not_converted_note": "Per recording, the NIRx probeInfo.mat (NIRStar template-head optode positions), .nosatflags_wl1/2 (14 recordings), .inf (NIRStar subject-information form), .set, .tpl, .dat, .avg, .txt and _config.txt files, and Data Orgnization.pdf are not converted; they stay available from the source."
+}

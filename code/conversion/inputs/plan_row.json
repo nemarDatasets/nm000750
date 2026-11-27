@@ -1,0 +1,18 @@
+{
+ "id": "figshare_19131281",
+ "cid": "figshare:19131281",
+ "decision": "convert",
+ "reason": "",
+ "family": "nirx",
+ "fam_order": "3",
+ "hours": "2.71",
+ "participants": "13",
+ "format": "nirx",
+ "device": "NIRx",
+ "licence": "CC0-1.0",
+ "size_gb": "0.45",
+ "n_files": "458",
+ "bids_compliant": "no",
+ "local_path": "<NEMAR_WORKSPACE>",
+ "title": "Evaluating Balance Tasks using fNIRS"
+}

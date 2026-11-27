@@ -1,0 +1,44 @@
+{
+  "NIRSCoordinateSystem": "fsaverage",
+  "NIRSCoordinateUnits": "mm",
+  "NIRSCoordinateSystemDescription": "fsaverage MRI (FreeSurfer surface RAS) coordinates in millimetres. fsaverage's talairach.xfm is the identity, so these are also MNI305 coordinates; MNI152 coordinates reported by a source were used as reported (MNI152 and MNI305 differ by a few millimetres).",
+  "NIRSCoordinateProcessingDescription": "T6: source probe file sourcedata/figshare_19131281/Group1_Subject10_probeInfo.mat (NIRx probeInfo coords_s3/coords_d3; 39 of 39 files read agree): NIRx head ext1020sys positions of 104 standard_1005 names fitted to the template by a similarity transform (scale 10.4, RMS 9.0 mm), applied to the optodes; one geometry for the whole deposit",
+  "ProvenanceTier": "T6",
+  "Heuristic": true,
+  "MontageID": "m93744cd53218da68",
+  "MontageChannels": "montages/m93744cd53218da68_channels.tsv",
+  "RecordingsDescribed": 3,
+  "MontagesAmongRecordings": 1,
+  "SourceOptodesFile": "sub-12/nirs/sub-12_optodes.tsv",
+  "SourceCoordsystemFile": "sub-12/nirs/sub-12_coordsystem.json",
+  "SourceNIRSCoordinateSystem": "Other",
+  "SourceRecording": "sub-13/nirs/sub-13_task-Group3_nirs.snirf",
+  "TransformNativeMmToFsaverageMm": [
+    [
+      -10.400738,
+      -0.210784,
+      -0.191752,
+      141.125436
+    ],
+    [
+      0.184442,
+      -10.316791,
+      1.336544,
+      97.009786
+    ],
+    [
+      -0.217209,
+      1.332644,
+      10.316658,
+      -181.614637
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "FitRMSmm": 8.961488297931819,
+  "GeneratedBy": "geomd0_v6"
+}

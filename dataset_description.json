@@ -1,0 +1,38 @@
+{
+  "Name": "Evaluating Balance Tasks using fNIRS",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Almulla, Latifah",
+    "Ateeq, Ijlal Shahrukh",
+    "Al-Naib, Ibraheem",
+    "Althobaiti, Murad"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.6084/m9.figshare.19131281.v1",
+    "https://doi.org/10.1371/journal.pone.0265898"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "73d18a11e3",
+      "CodeURL": "https://github.com/nemarDatasets/nm000750/tree/main/code",
+      "Description": "Conversion of the public release to BIDS-NIRS"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.6084/m9.figshare.19131281.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.19131281.v1"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1371/journal.pone.0265898).",
+  "EthicsApprovals": [
+    "All the experiments were conducted in accordance with the Institutional Review Board for research ethics at Imam Abdulrahman Bin Faisal University."
+  ],
+  "Funding": [
+    "deanship of scientific research at imam abdulrahman bin faisal university, 2019-013-Eng"
+  ],
+  "Version": "1.0.12"
+}

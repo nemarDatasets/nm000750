@@ -1,0 +1,938 @@
+{
+ "cid": "figshare:19131281",
+ "code": "census-2026-11-04c",
+ "target_dir": "<NEMAR_WORKSPACE>",
+ "time": "2026-11-04T13:52:44Z",
+ "recordings": [
+  {
+   "format": "nirx",
+   "path": "Group3_Subject12.wl1",
+   "size": 2394529,
+   "n_samples": 935,
+   "fp": "4aaa55ca7994a636",
+   "fs": 3.472222,
+   "n_sources": 16,
+   "n_detectors": 16,
+   "n_pairs": 40,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2"
+   ],
+   "n_events": 10,
+   "device": "NIRSport 8x8 Tandem",
+   "hdr_subject": "1",
+   "duration_s": 269.2800172339211
+  },
+  {
+   "format": "nirx",
+   "path": "Group2_Subject8.wl1",
+   "size": 2115386,
+   "n_samples": 826,
+   "fp": "328c875e21f65403",
+   "fs": 3.472222,
+   "n_sources": 16,
+   "n_detectors": 16,
+   "n_pairs": 40,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2"
+   ],
+   "n_events": 10,
+   "device": "NIRSport 8x8 Tandem",
+   "hdr_subject": "1",
+   "duration_s": 237.88801522483297
+  },
+  {
+   "format": "nirx",
+   "path": "Group1_Subject10.wl1",
+   "size": 2130752,
+   "n_samples": 832,
+   "fp": "ccd3a0fe9727913a",
+   "fs": 3.472222,
+   "n_sources": 16,
+   "n_detectors": 16,
+   "n_pairs": 40,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2"
+   ],
+   "n_events": 10,
+   "device": "NIRSport 8x8 Tandem",
+   "hdr_subject": "1",
+   "duration_s": 239.61601533542498
+  },
+  {
+   "format": "nirx",
+   "path": "Group1_Subject9.wl1",
+   "size": 2123069,
+   "n_samples": 829,
+   "fp": "cba0c20c405e0f07",
+   "fs": 3.472222,
+   "n_sources": 16,
+   "n_detectors": 16,
+   "n_pairs": 40,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2"
+   ],
+   "n_events": 10,
+   "device": "NIRSport 8x8 Tandem",
+   "hdr_subject": "1",
+   "duration_s": 238.75201528012897
+  },
+  {
+   "format": "nirx",
+   "path": "Group2_Subject5.wl1",
+   "size": 2164039,
+   "n_samples": 845,
+   "fp": "0ce0dcf45ebfa964",
+   "fs": 3.472222,
+   "n_sources": 16,
+   "n_detectors": 16,
+   "n_pairs": 40,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2"
+   ],
+   "n_events": 10,
+   "device": "NIRSport 8x8 Tandem",
+   "hdr_subject": "1",
+   "duration_s": 243.360015575041
+  },
+  {
+   "format": "nirx",
+   "path": "Group3_Subject5.wl1",
+   "size": 2415023,
+   "n_samples": 943,
+   "fp": "b36e450b7f11b056",
+   "fs": 3.472222,
+   "n_sources": 16,
+   "n_detectors": 16,
+   "n_pairs": 40,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2"
+   ],
+   "n_events": 10,
+   "device": "NIRSport 8x8 Tandem",
+   "hdr_subject": "1",
+   "duration_s": 271.5840173813771
+  },
+  {
+   "format": "nirx",
+   "path": "Group3_Subject1.wl1",
+   "size": 2368919,
+   "n_samples": 925,
+   "fp": "3249e41bdf6796f0",
+   "fs": 3.472222,
+   "n_sources": 16,
+   "n_detectors": 16,
+   "n_pairs": 40,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2"
+   ],
+   "n_events": 10,
+   "device": "NIRSport 8x8 Tandem",
+   "hdr_subject": "1",
+   "duration_s": 266.4000170496011
+  },
+  {
+   "format": "nirx",
+   "path": "Group2_Subject6.wl1",
+   "size": 2194777,
+   "n_samples": 857,
+   "fp": "896f9ba72706f6ee",
+   "fs": 3.472222,
+   "n_sources": 16,
+   "n_detectors": 16,
+   "n_pairs": 40,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2"
+   ],
+   "n_events": 10,
+   "device": "NIRSport 8x8 Tandem",
+   "hdr_subject": "1",
+   "duration_s": 246.816015796225
+  },
+  {
+   "format": "nirx",
+   "path": "Group3_Subject6.wl1",
+   "size": 2394523,
+   "n_samples": 935,
+   "fp": "7c403bb69ab98fc6",
+   "fs": 3.472222,
+   "n_sources": 16,
+   "n_detectors": 16,
+   "n_pairs": 40,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2"
+   ],
+   "n_events": 10,
+   "device": "NIRSport 8x8 Tandem",
+   "hdr_subject": "1",
+   "duration_s": 269.2800172339211
+  },
+  {
+   "format": "nirx",
+   "path": "Group2_Subject10.wl1",
+   "size": 2115374,
+   "n_samples": 826,
+   "fp": "93659f5d894c1aa0",
+   "fs": 3.472222,
+   "n_sources": 16,
+   "n_detectors": 16,
+   "n_pairs": 40,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2"
+   ],
+   "n_events": 10,
+   "device": "NIRSport 8x8 Tandem",
+   "hdr_subject": "1",
+   "duration_s": 237.88801522483297
+  },
+  {
+   "format": "nirx",
+   "path": "Group2_Subject11.wl1",
+   "size": 2125630,
+   "n_samples": 830,
+   "fp": "110051f74bc4179a",
+   "fs": 3.472222,
+   "n_sources": 16,
+   "n_detectors": 16,
+   "n_pairs": 40,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2"
+   ],
+   "n_events": 10,
+   "device": "NIRSport 8x8 Tandem",
+   "hdr_subject": "1",
+   "duration_s": 239.04001529856097
+  },
+  {
+   "format": "nirx",
+   "path": "Group1_Subject6.wl1",
+   "size": 2138435,
+   "n_samples": 835,
+   "fp": "6f0feb83334525e9",
+   "fs": 3.472222,
+   "n_sources": 16,
+   "n_detectors": 16,
+   "n_pairs": 40,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2"
+   ],
+   "n_events": 10,
+   "device": "NIRSport 8x8 Tandem",
+   "hdr_subject": "1",
+   "duration_s": 240.48001539072098
+  },
+  {
+   "format": "nirx",
+   "path": "Group2_Subject7.wl1",
+   "size": 2120508,
+   "n_samples": 828,
+   "fp": "6484fe2f2321f115",
+   "fs": 3.472222,
+   "n_sources": 16,
+   "n_detectors": 16,
+   "n_pairs": 40,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2"
+   ],
+   "n_events": 10,
+   "device": "NIRSport 8x8 Tandem",
+   "hdr_subject": "1",
+   "duration_s": 238.46401526169697
+  },
+  {
+   "format": "nirx",
+   "path": "Group3_Subject10.wl1",
+   "size": 2404779,
+   "n_samples": 939,
+   "fp": "cc412335ff57c56b",
+   "fs": 3.472222,
+   "n_sources": 16,
+   "n_detectors": 16,
+   "n_pairs": 40,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2"
+   ],
+   "n_events": 10,
+   "device": "NIRSport 8x8 Tandem",
+   "hdr_subject": "1",
+   "duration_s": 270.4320173076491
+  },
+  {
+   "format": "nirx",
+   "path": "Group2_Subject12.wl1",
+   "size": 2120502,
+   "n_samples": 828,
+   "fp": "29b97c6f05cc5c70",
+   "fs": 3.472222,
+   "n_sources": 16,
+   "n_detectors": 16,
+   "n_pairs": 40,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2"
+   ],
+   "n_events": 10,
+   "device": "NIRSport 8x8 Tandem",
+   "hdr_subject": "1",
+   "duration_s": 238.46401526169697
+  },
+  {
+   "format": "nirx",
+   "path": "Group3_Subject9.wl1",
+   "size": 2407340,
+   "n_samples": 940,
+   "fp": "9e8d44fa27acb169",
+   "fs": 3.472222,
+   "n_sources": 16,
+   "n_detectors": 16,
+   "n_pairs": 40,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2"
+   ],
+   "n_events": 10,
+   "device": "NIRSport 8x8 Tandem",
+   "hdr_subject": "1",
+   "duration_s": 270.7200173260811
+  },
+  {
+   "format": "nirx",
+   "path": "Group2_Subject9.wl1",
+   "size": 2117947,
+   "n_samples": 827,
+   "fp": "bd3a5864798b57ff",
+   "fs": 3.472222,
+   "n_sources": 16,
+   "n_detectors": 16,
+   "n_pairs": 40,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2"
+   ],
+   "n_events": 10,
+   "device": "NIRSport 8x8 Tandem",
+   "hdr_subject": "1",
+   "duration_s": 238.17601524326497
+  },
+  {
+   "format": "nirx",
+   "path": "Group1_Subject4.wl1",
+   "size": 2130752,
+   "n_samples": 832,
+   "fp": "ecbff396b76319d5",
+   "fs": 3.472222,
+   "n_sources": 16,
+   "n_detectors": 16,
+   "n_pairs": 40,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2"
+   ],
+   "n_events": 10,
+   "device": "NIRSport 8x8 Tandem",
+   "hdr_subject": "1",
+   "duration_s": 239.61601533542498
+  },
+  {
+   "format": "nirx",
+   "path": "Group3_Subject11.wl1",
+   "size": 2386852,
+   "n_samples": 932,
+   "fp": "a35aca5008fafe05",
+   "fs": 3.472222,
+   "n_sources": 16,
+   "n_detectors": 16,
+   "n_pairs": 40,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2"
+   ],
+   "n_events": 10,
+   "device": "NIRSport 8x8 Tandem",
+   "hdr_subject": "1",
+   "duration_s": 268.4160171786251
+  },
+  {
+   "format": "nirx",
+   "path": "Group1_Subject12.wl1",
+   "size": 2128191,
+   "n_samples": 831,
+   "fp": "ae4daf7ba7ec05ca",
+   "fs": 3.472222,
+   "n_sources": 16,
+   "n_detectors": 16,
+   "n_pairs": 40,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2"
+   ],
+   "n_events": 10,
+   "device": "NIRSport 8x8 Tandem",
+   "hdr_subject": "1",
+   "duration_s": 239.32801531699297
+  },
+  {
+   "format": "nirx",
+   "path": "Group3_Subject4.wl1",
+   "size": 2379951,
+   "n_samples": 933,
+   "fp": "b1fa2fe02b756425",
+   "fs": 3.472222,
+   "n_sources": 16,
+   "n_detectors": 16,
+   "n_pairs": 40,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2"
+   ],
+   "n_events": 10,
+   "device": "NIRSport 8x8 Tandem",
+   "hdr_subject": "1",
+   "duration_s": 268.7040171970571
+  },
+  {
+   "format": "nirx",
+   "path": "Group2_Subject2.wl1",
+   "size": 2110264,
+   "n_samples": 824,
+   "fp": "1210f50a8d18742a",
+   "fs": 3.472222,
+   "n_sources": 16,
+   "n_detectors": 16,
+   "n_pairs": 40,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2"
+   ],
+   "n_events": 10,
+   "device": "NIRSport 8x8 Tandem",
+   "hdr_subject": "1",
+   "duration_s": 237.31201518796897
+  },
+  {
+   "format": "nirx",
+   "path": "Group2_Subject3.wl1",
+   "size": 2115380,
+   "n_samples": 826,
+   "fp": "977d9861fd039962",
+   "fs": 3.472222,
+   "n_sources": 16,
+   "n_detectors": 16,
+   "n_pairs": 40,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2"
+   ],
+   "n_events": 10,
+   "device": "NIRSport 8x8 Tandem",
+   "hdr_subject": "1",
+   "duration_s": 237.88801522483297
+  },
+  {
+   "format": "nirx",
+   "path": "Group1_Subject7.wl1",
+   "size": 2123063,
+   "n_samples": 829,
+   "fp": "fc5bc31da3006508",
+   "fs": 3.472222,
+   "n_sources": 16,
+   "n_detectors": 16,
+   "n_pairs": 40,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2"
+   ],
+   "n_events": 10,
+   "device": "NIRSport 8x8 Tandem",
+   "hdr_subject": "1",
+   "duration_s": 238.75201528012897
+  },
+  {
+   "format": "nirx",
+   "path": "Group1_Subject11.wl1",
+   "size": 2123063,
+   "n_samples": 829,
+   "fp": "712a22739654f3b4",
+   "fs": 3.472222,
+   "n_sources": 16,
+   "n_detectors": 16,
+   "n_pairs": 40,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2"
+   ],
+   "n_events": 10,
+   "device": "NIRSport 8x8 Tandem",
+   "hdr_subject": "1",
+   "duration_s": 238.75201528012897
+  },
+  {
+   "format": "nirx",
+   "path": "Group1_Subject8.wl1",
+   "size": 2376602,
+   "n_samples": 928,
+   "fp": "c239b76a9401e667",
+   "fs": 3.472222,
+   "n_sources": 16,
+   "n_detectors": 16,
+   "n_pairs": 40,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2"
+   ],
+   "n_events": 10,
+   "device": "NIRSport 8x8 Tandem",
+   "hdr_subject": "1",
+   "duration_s": 267.2640171048971
+  },
+  {
+   "format": "nirx",
+   "path": "Group2_Subject1.wl1",
+   "size": 2105142,
+   "n_samples": 822,
+   "fp": "0053386f0ca16226",
+   "fs": 3.472222,
+   "n_sources": 16,
+   "n_detectors": 16,
+   "n_pairs": 40,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2"
+   ],
+   "n_events": 10,
+   "device": "NIRSport 8x8 Tandem",
+   "hdr_subject": "1",
+   "duration_s": 236.73601515110497
+  },
+  {
+   "format": "nirx",
+   "path": "Group3_Subject7.wl1",
+   "size": 2404779,
+   "n_samples": 939,
+   "fp": "868a4afb72d50ac4",
+   "fs": 3.472222,
+   "n_sources": 16,
+   "n_detectors": 16,
+   "n_pairs": 40,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2"
+   ],
+   "n_events": 10,
+   "device": "NIRSport 8x8 Tandem",
+   "hdr_subject": "1",
+   "duration_s": 270.4320173076491
+  },
+  {
+   "format": "nirx",
+   "path": "Group2_Subject4.wl1",
+   "size": 2133313,
+   "n_samples": 833,
+   "fp": "8568e4bd6756eaaa",
+   "fs": 3.472222,
+   "n_sources": 16,
+   "n_detectors": 16,
+   "n_pairs": 40,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2"
+   ],
+   "n_events": 10,
+   "device": "NIRSport 8x8 Tandem",
+   "hdr_subject": "1",
+   "duration_s": 239.90401535385698
+  },
+  {
+   "format": "nirx",
+   "path": "Group3_Subject3.wl1",
+   "size": 2356114,
+   "n_samples": 920,
+   "fp": "d22912c2610861ed",
+   "fs": 3.472222,
+   "n_sources": 16,
+   "n_detectors": 16,
+   "n_pairs": 40,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2"
+   ],
+   "n_events": 10,
+   "device": "NIRSport 8x8 Tandem",
+   "hdr_subject": "1",
+   "duration_s": 264.9600169574411
+  },
+  {
+   "format": "nirx",
+   "path": "Group1_Subject2.wl1",
+   "size": 2112825,
+   "n_samples": 825,
+   "fp": "c3fed0dd8f2b25e1",
+   "fs": 3.472222,
+   "n_sources": 16,
+   "n_detectors": 16,
+   "n_pairs": 40,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2"
+   ],
+   "n_events": 10,
+   "device": "NIRSport 8x8 Tandem",
+   "hdr_subject": "1",
+   "duration_s": 237.60001520640097
+  },
+  {
+   "format": "nirx",
+   "path": "Group1_Subject13.wl1",
+   "size": 2117947,
+   "n_samples": 827,
+   "fp": "a81b3e191cb2ca46",
+   "fs": 3.472222,
+   "n_sources": 16,
+   "n_detectors": 16,
+   "n_pairs": 40,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2"
+   ],
+   "n_events": 10,
+   "device": "NIRSport 8x8 Tandem",
+   "hdr_subject": "1",
+   "duration_s": 238.17601524326497
+  },
+  {
+   "format": "nirx",
+   "path": "Group2_Subject13.wl1",
+   "size": 2123069,
+   "n_samples": 829,
+   "fp": "c2f6bc081e940fbd",
+   "fs": 3.472222,
+   "n_sources": 16,
+   "n_detectors": 16,
+   "n_pairs": 40,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2"
+   ],
+   "n_events": 10,
+   "device": "NIRSport 8x8 Tandem",
+   "hdr_subject": "1",
+   "duration_s": 238.75201528012897
+  },
+  {
+   "format": "nirx",
+   "path": "Group3_Subject8.wl1",
+   "size": 2391974,
+   "n_samples": 934,
+   "fp": "7d48c82c88758792",
+   "fs": 3.472222,
+   "n_sources": 16,
+   "n_detectors": 16,
+   "n_pairs": 40,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2"
+   ],
+   "n_events": 10,
+   "device": "NIRSport 8x8 Tandem",
+   "hdr_subject": "1",
+   "duration_s": 268.9920172154891
+  },
+  {
+   "format": "nirx",
+   "path": "Group3_Subject2.wl1",
+   "size": 2363803,
+   "n_samples": 923,
+   "fp": "a47a7392aa8e544b",
+   "fs": 3.472222,
+   "n_sources": 16,
+   "n_detectors": 16,
+   "n_pairs": 40,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2"
+   ],
+   "n_events": 10,
+   "device": "NIRSport 8x8 Tandem",
+   "hdr_subject": "1",
+   "duration_s": 265.8240170127371
+  },
+  {
+   "format": "nirx",
+   "path": "Group1_Subject1.wl1",
+   "size": 2135868,
+   "n_samples": 834,
+   "fp": "517fe9ef1084a6a8",
+   "fs": 3.472222,
+   "n_sources": 16,
+   "n_detectors": 16,
+   "n_pairs": 40,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2"
+   ],
+   "n_events": 10,
+   "device": "NIRSport 8x8 Tandem",
+   "hdr_subject": "1",
+   "duration_s": 240.19201537228898
+  },
+  {
+   "format": "nirx",
+   "path": "Group1_Subject5.wl1",
+   "size": 2138435,
+   "n_samples": 835,
+   "fp": "d82f7486438a51aa",
+   "fs": 3.472222,
+   "n_sources": 16,
+   "n_detectors": 16,
+   "n_pairs": 40,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2"
+   ],
+   "n_events": 10,
+   "device": "NIRSport 8x8 Tandem",
+   "hdr_subject": "1",
+   "duration_s": 240.48001539072098
+  },
+  {
+   "format": "nirx",
+   "path": "Group3_Subject13.wl1",
+   "size": 2466237,
+   "n_samples": 963,
+   "fp": "5a9dc29c2813560a",
+   "fs": 3.472222,
+   "n_sources": 16,
+   "n_detectors": 16,
+   "n_pairs": 40,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2"
+   ],
+   "n_events": 10,
+   "device": "NIRSport 8x8 Tandem",
+   "hdr_subject": "1",
+   "duration_s": 277.34401775001714
+  },
+  {
+   "format": "nirx",
+   "path": "Group1_Subject3.wl1",
+   "size": 2100020,
+   "n_samples": 820,
+   "fp": "36029b258c275bd4",
+   "fs": 3.472222,
+   "n_sources": 16,
+   "n_detectors": 16,
+   "n_pairs": 40,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "conditions": [
+    "1",
+    "2"
+   ],
+   "n_events": 10,
+   "device": "NIRSport 8x8 Tandem",
+   "hdr_subject": "1",
+   "duration_s": 236.16001511424096
+  }
+ ],
+ "sidecars": [],
+ "participants": [],
+ "channels_tsv": [],
+ "events_types": {},
+ "errors": [],
+ "exts": {
+  "inf": 39,
+  "wl2": 39,
+  "txt": 39,
+  "set": 39,
+  "evt": 39,
+  "tpl": 39,
+  "hdr": 39,
+  "dat": 39,
+  "mat": 39,
+  "wl1": 39,
+  "avg": 39,
+  "nosatflags_wl1": 14,
+  "nosatflags_wl2": 14,
+  "pdf": 1
+ },
+ "n_files": 458,
+ "bytes": 452266586,
+ "n_entries": 458,
+ "bids_dirs": [],
+ "kind_counts": {
+  "generic": 117,
+  "nirx_hdr": 39,
+  "nirx_wl1": 39
+ },
+ "state": "measured",
+ "seconds": 6.2,
+ "_enrich_note": "fields names_sample/readme and per-recording meta (acquisition metadata) left out; not read by the converter"
+}

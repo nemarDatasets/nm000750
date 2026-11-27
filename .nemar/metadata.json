@@ -1,0 +1,106 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "title": "Evaluating Balance Tasks using fNIRS",
+  "description": "This dataset contains continuous-wave fNIRS recordings from 13 healthy adults performing static and dynamic standing balance tasks under three conditions: action observation, action observation combined with motor imagery, and motor imagery alone. Data were acquired with a NIRx NIRSport 2 tandem system at 760 and 850 nm and converted to BIDS-NIRS (SNIRF). It supports evaluation of the feasibility of fNIRS for studying observation and imagery of balance tasks.",
+  "methods_description": "Raw data were collected with a continuous-wave NIRx NIRSport 2 tandem fNIRS system (760/850 nm, about 3.47 Hz, 16 sources, 40 channels) over prefrontal, left motor and right motor cortices using a 10-20-based montage. Each of 13 subjects completed three experiments (action observation, action observation plus motor imagery, motor imagery), with alternating rest and task blocks. NIRx exports were converted to SNIRF without filtering or resampling.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "authors": {
+    "Almulla, Latifah": {
+      "orcid": "0000-0003-3165-8561"
+    },
+    "Ateeq, Ijlal Shahrukh": {
+      "orcid": "0000-0002-3404-0508"
+    },
+    "Al-Naib, Ibraheem": {
+      "orcid": "0000-0002-7499-0655"
+    },
+    "Althobaiti, Murad": {
+      "orcid": "0000-0002-8084-6916"
+    }
+  },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "balance"
+    },
+    {
+      "term": "motor imagery"
+    },
+    {
+      "term": "action observation"
+    },
+    {
+      "term": "healthy adults"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.19131281.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0265898",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000750",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000750",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "Deanship of Scientific Research at Imam Abdulrahman Bin Faisal University",
+      "award_number": "2019-013-Eng"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "sizes": [
+    "325 MB (377 files)"
+  ],
+  "formats": [
+    ".avg",
+    ".dat",
+    ".evt",
+    ".hdr",
+    ".inf",
+    ".json",
+    ".mat",
+    ".md",
+    ".nosatflags_wl1",
+    ".nosatflags_wl2",
+    ".pdf",
+    ".png",
+    ".py",
+    ".set",
+    ".sh",
+    ".snirf",
+    ".tpl",
+    ".tsv",
+    ".txt",
+    ".wl1",
+    ".wl2",
+    ".yml"
+  ],
+  "source_hash": "26583cbde85d70a4720cccf1c5f43f42208a902ce8d218b3dc21dc09ad00556e"
+}

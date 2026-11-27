@@ -1,0 +1,12 @@
+{
+  "TaskName": "Group2",
+  "SamplingFrequency": 3.47222,
+  "NIRSChannelCount": 80,
+  "NIRSSourceOptodeCount": 16,
+  "NIRSDetectorOptodeCount": 16,
+  "RecordingDuration": 239.04,
+  "RecordingType": "continuous",
+  "Manufacturer": "NIRx Medizintechnik GmbH",
+  "ManufacturersModelName": "NIRSport 8x8 Tandem",
+  "NIRSPlacementScheme": "montage based on the 10-20 system, over prefrontal cortex, left motor cortex, right motor cortex (see README)"
+}

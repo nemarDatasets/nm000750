@@ -1,0 +1,53 @@
+1.0.12
+  - Removed the remaining notes that described this dataset as unpublished (sourcedata/README, code/ notes); the licence of the source permits redistribution
+
+1.0.11
+  - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
+
+1.0.10
+  - Version 1.0.10 recorded in dataset_description.json; root LICENSE added (official CC0-1.0 text).
+
+1.0.9
+  - README: the 'private copy, not for publication' wording replaced; the licence of the source permits redistribution.
+  - dataset_description.json: GeneratedBy no longer describes the conversion as made for a private copy.
+
+1.0.8
+  - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
+
+1.0.7
+  - Name changed to "fNIRS during action observation, motor imagery or both for balance tasks in healthy adults (Almulla et al. 2022)" (was "fNIRS during observation and motor imagery of balance tasks (Almulla et al. 2022)"); README title updated to match
+  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
+  - Paper DOI badge added to README (for the EEGDash 'Read paper' link)
+
+1.0.6
+  - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
+
+1.0.5
+  - derivatives/fnirs-montage/README.md corrected by the geometry lane README check (geomd0_v25): scoped wording and a per-montage transform section; positions and tables unchanged.
+
+1.0.4
+  - Track 2 wave DCE enrichment (Bruno 2026-11-11), additions only: nothing already in the deposit was changed.
+  - derivatives/fnirs-montage/: fNIRS montage derivative added (33 text file(s), checked against its MANIFEST.sha256 and the montage QA).
+  - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json.
+
+1.0.3
+  - Track 2 enrichment (Bruno 2026-11-09), missing values only: nothing already in the deposit was changed.
+  - dataset_description.json: Funding added (1 entry), copied verbatim (funder and award) from the Crossref record of the dataset paper (doi:10.1371/journal.pone.0265898).
+
+1.0.2
+  - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 518ec8083533; MATCH.md: fact by fact, deposit value, paper value, verdict, quote, source/page) and the README section "Paper and verification".
+  - sourcedata/paper/ added: 10.1371_journal.pone.0265898.txt (CC-BY).
+  - dataset_description.json: EthicsApprovals added (only fields that were missing).
+  - *_nirs.json: NIRSPlacementScheme added to 39 sidecar files (descriptive fields stated by the paper); no value from the data changed.
+  - README Known issues: 3 disagreement(s) between the paper and the data recorded; the data were kept.
+
+1.0.1
+  - sourcedata/ added: the original release files exactly as downloaded (458 files, 452,266,586 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
+  - code/ added: converter snapshot 73d18a11e3, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
+  - sourcedata/paper/ added: open-access PDF of the paper (licence CC-BY, see paper/LICENSE.txt).
+  - code/qc/ added: unit check OK; channel layout CONSISTENT, 8 outlier recordings.
+  - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
+  - Name changed to "fNIRS during observation and motor imagery of balance tasks (Almulla et al. 2022)" (was "Evaluating Balance Tasks using fNIRS").
+
+1.0.0
+  - Initial private NEMAR copy.
