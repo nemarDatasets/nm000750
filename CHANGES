@@ -54,3 +54,5 @@
 
 1.0.0
   - Initial private NEMAR copy.
+2026-11-28
+  - Optode positions added from the release's NIRStar probeInfo.mat files (template head-model positions, mm): SNIRF probe/sourcePos3D and detectorPos3D, optodes.tsv, coordsystem.json. Signal data, time, measurement lists and events are unchanged (verified by content hash).

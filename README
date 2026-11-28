@@ -43,12 +43,15 @@ The raw data of this study was obtained from continuous wave fNIRS system (tande
 - NIRx exports (.hdr + .wl1/.wl2) were written to SNIRF 1.1: channels are the S-D-Mask pairs in S-D-Key order, time = sample index / SamplingRate, events from the header marker table (or .evt file); durations are n/a.
 - Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- Notes from the readers: NIRx export: events from hdr; positions (probeInfo.mat) not converted.
+- Notes from the readers: NIRx export: events from hdr; positions taken from probeInfo.mat (see Optode positions).
 
 ## Optode positions
 
-- The converted recording files carry no optode positions. Probe layouts or positions kept in other files of the release (for example probeInfo.mat or layout files) are not converted; optodes.tsv lists the optodes with n/a coordinates.
-- Census position class: (a) MNI / template 3D.
+- The recording files now carry 3D optode positions (SNIRF probe/sourcePos3D and detectorPos3D, millimetres) and optodes.tsv lists the same coordinates.
+- Source: the NIRStar `*_probeInfo.mat` files of the release (figshare:19131281; NIRStar *_probeInfo.mat files; fields probeInfo.probes.coords_s3 and coords_d3; the files do not name the head model). All 78 probeInfo files of the release hold the same optode coordinates (16 sources, 16 detectors), so one layout is used for every recording.
+- These are template positions of the cap layout on a standard head model written by the acquisition software. They were not digitised per participant. The probeInfo files carry no unit field; the values are centimetres (the convention of this NIRx format, as read by MNE-Python's NIRx reader, and the only reading under which the distances match the nominal values of the NIRStar headers) and are written here in millimetres. coordsystem.json says Other because the files do not state the exact template variant or coordinate frame.
+- Source-detector distances computed from these positions: 25.6-46.8 mm for the regular channels (the NIRStar headers give nominal 30 mm).
+- The 2D layout coordinates of probeInfo (coords_s2/coords_d2, unitless drawing coordinates) are not converted.
 
 ## Events
 
