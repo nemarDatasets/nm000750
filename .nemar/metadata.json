@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Evaluating Balance Tasks using fNIRS",
-  "description": "Continuous-wave fNIRS recordings from 13 healthy adults performing static and dynamic standing balance tasks under three conditions: action observation, action observation combined with motor imagery, and motor imagery alone. Data were acquired with a NIRx NIRSport 2 tandem system (760/850 nm) over prefrontal and bilateral motor cortices. This copy converts the original figshare release to BIDS-NIRS (SNIRF), giving 39 recordings across three task groups.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRSport 2 tandem continuous-wave system at 760 and 850 nm, with 16 sources and a montage based on the 10-20 system covering prefrontal, left motor and right motor cortices. Each of the 13 subjects completed three experiments (action observation, action observation with motor imagery, motor imagery), with alternating rest and task blocks. NIRx exports were converted to SNIRF without filtering or resampling.",
+  "description": "Continuous-wave fNIRS recordings from 13 healthy adults performing static and dynamic standing balance tasks under three conditions: action observation, action observation combined with motor imagery, and motor imagery alone. Data were acquired with a NIRx NIRSport 2 system (760/850 nm) and converted to BIDS-NIRS (SNIRF), with template optode positions and rest/task events. The dataset supports a feasibility study of observation and motor imagery for balance training.",
+  "methods_description": "Recordings were made with a tandem NIRSport 2 continuous-wave fNIRS system (NIRx Medical Technologies) using 16 sources and detectors at 760 and 850 nm. Each of the 13 analysed subjects completed three experiments (action observation, action observation plus motor imagery, motor imagery), with alternating rest and task blocks. Raw NIRx files were converted to SNIRF without filtering or resampling.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,9 +25,6 @@
       "term": "fNIRS"
     },
     {
-      "term": "near-infrared spectroscopy"
-    },
-    {
       "term": "motor imagery"
     },
     {
@@ -37,7 +34,12 @@
       "term": "balance"
     },
     {
-      "term": "motor cortex"
+      "term": "Postural Balance",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004856"
+    },
+    {
+      "term": "near-infrared spectroscopy"
     }
   ],
   "related_identifiers": [
@@ -74,7 +76,7 @@
     "nirs"
   ],
   "sizes": [
-    "325 MB (377 files)"
+    "383 MB (455 files)"
   ],
   "formats": [
     ".json",
@@ -86,5 +88,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "e617986d7c3e62878d5e77bf01d790b1a64867565ded0b39a7ffc204002bf1b3"
+  "source_hash": "4aa4796a81b16ec4b0ed774337bc6861251df7fcc92e815ff48cf43d458d984f"
 }
