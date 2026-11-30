@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Evaluating Balance Tasks using fNIRS",
-  "description": "Continuous-wave fNIRS recordings from 13 healthy adults performing static and dynamic standing balance tasks under three conditions: action observation, action observation combined with motor imagery, and motor imagery alone. Data were acquired with a NIRx NIRSport 2 system (760/850 nm) and converted to BIDS-NIRS (SNIRF), with template optode positions and rest/task events. The dataset supports a feasibility study of observation and motor imagery for balance training.",
-  "methods_description": "Recordings were made with a tandem NIRSport 2 continuous-wave fNIRS system (NIRx Medical Technologies) using 16 sources and detectors at 760 and 850 nm. Each of the 13 analysed subjects completed three experiments (action observation, action observation plus motor imagery, motor imagery), with alternating rest and task blocks. Raw NIRx files were converted to SNIRF without filtering or resampling.",
+  "description": "Continuous-wave fNIRS recordings from thirteen healthy adults performing balance tasks under three conditions: action observation, action observation combined with motor imagery, and motor imagery alone. Data were acquired with a NIRx NIRSport 2 system (760/850 nm) and converted to BIDS-NIRS (SNIRF) with template optode positions. The dataset supports evaluation of the feasibility of observation and imagery-based balance tasks.",
+  "methods_description": "Recorded with a tandem NIRx NIRSport 2 continuous-wave fNIRS system (760 and 850 nm; 16 sources, 16 detectors in the probe layout). Each of 13 subjects completed three experiments (action observation, action observation plus motor imagery, motor imagery) alternating rest and task blocks. Raw NIRx files were converted to SNIRF 1.1 without filtering or resampling.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -39,7 +39,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004856"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "Near-Infrared Spectroscopy"
     }
   ],
   "related_identifiers": [
@@ -88,5 +88,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "4aa4796a81b16ec4b0ed774337bc6861251df7fcc92e815ff48cf43d458d984f"
+  "source_hash": "51e2fca6978646a730869d4ef227d71b23a4fafd9b2dcbf562b6e402496eebf3"
 }
