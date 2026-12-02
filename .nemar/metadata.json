@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Evaluating Balance Tasks using fNIRS",
-  "description": "This dataset contains continuous-wave fNIRS recordings from 13 healthy adults performing balance-related tasks under three conditions: action observation, combined action observation and motor imagery, and motor imagery alone. Data were acquired with a NIRx NIRSport tandem system (760 and 850 nm) and converted to BIDS-NIRS (SNIRF) with template optode positions. The data support evaluation of the feasibility of fNIRS for observation and motor imagery balance-task research.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport 8x8 Tandem system (16 sources, 16 detectors, wavelengths 760 and 850 nm, 3.47 Hz sampling). Each of 13 subjects completed three experiments (action observation, action observation with motor imagery, motor imagery), with alternating rest and task blocks marked by events.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 13 healthy adults performing balance-related tasks under three conditions: action observation, combined action observation and motor imagery, and motor imagery alone. Data were acquired with a continuous-wave NIRx NIRSport tandem system and converted to BIDS-NIRS (SNIRF) with template optode positions. The dataset supports feasibility evaluation of observation and motor imagery for balance tasks.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport 8x8 Tandem system (760 and 850 nm, about 3.47 Hz sampling, 16 sources and 16 detectors). Each of 13 participants completed three task groups (action observation, action observation plus motor imagery, motor imagery) with alternating rest and task blocks marked by event codes.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -37,7 +37,7 @@
       "term": "balance"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "healthy adults"
     }
   ],
   "related_identifiers": [
@@ -86,5 +86,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "2ea0dcd932d32d97e832f114ff66a4364972b2cd7edc86664d8ba6e49d487fa4"
+  "source_hash": "9e086ec8735e0f3d9edcff5a2c965d02dd459cc442c2e25342eb6d9c6518c89c"
 }
