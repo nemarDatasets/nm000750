@@ -29,7 +29,7 @@ Almulla, Latifah, Ateeq, Ijlal Shahrukh, Al-Naib, Ibraheem, Althobaiti, Murad. "
 ## Licence and ethics status (2026-12-01)
 
 - Licence recorded for this deposit: CC0-1.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
-- Ethics approvals recorded in dataset_description.json: All the experiments were conducted in accordance with the Institutional Review Board for research ethics at Imam Abdulrahman Bin Faisal University..
+- Ethics approvals recorded in dataset_description.json: All the experiments were conducted in accordance with the Institutional Review Board for research ethics at Imam Abdulrahman Bin Faisal University.
 
 
 ## At a glance
@@ -84,8 +84,8 @@ Almulla, Latifah, Ateeq, Ijlal Shahrukh, Al-Naib, Ibraheem, Althobaiti, Murad. "
 
 ## Source data, code and quality checks (version 1.0.1)
 
-- sourcedata/figshare_19131281/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- sourcedata/: not included in this public NEMAR deposit (see Privacy / sourcedata note below); the original release files remain available from Figshare (https://doi.org/10.6084/m9.figshare.19131281.v1).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from a local download of the upstream Figshare release, review and verification reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 8 outlier recordings.
 - The paper PDF is not included in this copy; the paper is cited by DOI.
@@ -111,5 +111,5 @@ Almulla, Latifah, Ateeq, Ijlal Shahrukh, Al-Naib, Ibraheem, Althobaiti, Murad. "
 ## Privacy / sourcedata note
 Raw vendor archives under `sourcedata/` (and auxiliary QC PNG plots) were omitted from this public NEMAR release to ensure zero participant names, free-text identifiers, or raw recording timestamps remain in the repository. All BIDS neural recordings are preserved; original source files remain available at the upstream DOI listed in `SourceDatasets`.
 ## SNIRF container notes
-- Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered.
+- All 39 SNIRF files carry 3D template-head optode coordinates in probe/sourcePos3D and probe/detectorPos3D (16 sources, 16 detectors, millimetres; added in version 1.0.14 from the release's NIRStar *_probeInfo.mat files, matching optodes.tsv).
 - All 39 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.
