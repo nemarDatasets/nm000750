@@ -10,6 +10,11 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 
 The raw data of this study was obtained from continuous wave fNIRS system (tandem NIRSPORT 2 fNIRS system, from NIRx Medical Technologies, LLC). All of the files obtained by this instrument in this study are fully available without any restriction. Following are the organization of the data:1) [...]
 
+
+## Citation and contact
+
+Almulla, Latifah, Ateeq, Ijlal Shahrukh, Al-Naib, Ibraheem, Althobaiti, Murad. "Evaluating Balance Tasks using fNIRS". https://doi.org/10.6084/m9.figshare.19131281.v1. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source
 
 - Repository: figshare (figshare:19131281)
@@ -19,6 +24,17 @@ The raw data of this study was obtained from continuous wave fNIRS system (tande
 - Publication year: 2022
 - Licence stated by the source: CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/legalcode)
 - Associated paper: doi:10.1371/journal.pone.0265898 (Observation and motor imagery balance tasks evaluation: An fNIRS feasibility study) [paper link (confirmed, repo;reverse;title)]
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC0-1.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: All the experiments were conducted in accordance with the Institutional Review Board for research ethics at Imam Abdulrahman Bin Faisal University..
+
+
+## At a glance
+
+- 13 participant(s); 39 SNIRF recording(s); task(s): Group1, Group2, Group3; device (sidecar): NIRx Medizintechnik GmbH NIRSport 8x8 Tandem; sampling 3.47222 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 
