@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Evaluating Balance Tasks using fNIRS",
-  "description": "Continuous-wave fNIRS recordings from 13 healthy adults performing balance-related tasks under three conditions: action observation, motor imagery, and combined action observation with motor imagery. The data were collected to assess the feasibility of fNIRS for evaluating observation and motor imagery balance tasks. This is a BIDS-NIRS (SNIRF) conversion of a public figshare release, with 39 recordings and template optode positions.",
-  "methods_description": "Data were acquired with a continuous-wave NIRx NIRSport 2 tandem fNIRS system (760 and 850 nm, about 3.47 Hz sampling, 16 sources and 16 detectors). Each of the 13 subjects completed three task groups (action observation, action observation with motor imagery, motor imagery), with alternating rest and task blocks marked by events. Raw NIRx files were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains continuous-wave fNIRS recordings from 13 healthy adults performing balance-related tasks under three conditions: action observation, combined action observation and motor imagery, and motor imagery alone. Data were acquired with a NIRx NIRSport tandem system (760 and 850 nm) and converted to BIDS-NIRS (SNIRF) with template optode positions. The data support evaluation of the feasibility of fNIRS for observation and motor imagery balance-task research.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport 8x8 Tandem system (16 sources, 16 detectors, wavelengths 760 and 850 nm, 3.47 Hz sampling). Each of 13 subjects completed three experiments (action observation, action observation with motor imagery, motor imagery), with alternating rest and task blocks marked by events.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,6 +25,9 @@
       "term": "fNIRS"
     },
     {
+      "term": "near-infrared spectroscopy"
+    },
+    {
       "term": "motor imagery"
     },
     {
@@ -34,14 +37,7 @@
       "term": "balance"
     },
     {
-      "term": "Postural Balance",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004856"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -68,7 +64,7 @@
   ],
   "funding_references": [
     {
-      "funder_name": "Deanship of Scientific Research, Imam Abdulrahman Bin Faisal University",
+      "funder_name": "Deanship of Scientific Research at Imam Abdulrahman Bin Faisal University",
       "award_number": "2019-013-Eng"
     }
   ],
@@ -90,5 +86,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "6814d5b46750315de64e0d91385e4afe075f7516463a3beed2cb3c1787f5d2a8"
+  "source_hash": "2ea0dcd932d32d97e832f114ff66a4364972b2cd7edc86664d8ba6e49d487fa4"
 }
